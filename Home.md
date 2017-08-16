@@ -1,8 +1,8 @@
 # EarthWalkSoftware/alpine-svn
 
-### AlpineLinux + Subversion + Apache 2 + WebDav
+### Alpine Linux + Subversion + Apache 2 + WebDav
 
-Subversion via an Apache2 server running apache2-webdav in a very small AlpineLinux docker-container.
+Subversion via an Apache2 server running apache2-webdav in a very small Alpine Linux docker-container.
 
 _____________________
 
@@ -14,5 +14,5 @@ _____________________
 
 The following pages are available:
 
-+ [Install, Configure and Run the container](https://github.com/EarthWalkSoftware/alpine-svn/wiki/Download,-Install-and-Configure)
++ [Download, Install and Configure](https://github.com/EarthWalkSoftware/alpine-svn/wiki/Download,-Install-and-Configure)
 +
