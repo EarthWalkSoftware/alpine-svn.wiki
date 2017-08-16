@@ -6,7 +6,7 @@ Install, Configure and Run the *alpine-svn docker* container.
 
       docker run -d -P --name=apache-svn earthwalksoftware/alpine-svn  
 
-This will run subversion in a container named apache-svn.  The subversion repositories will be in a folder (/svn) inside the container.  The container may be accessed from the docker host at
+This will run *alpine-svn* in a container named **apache-svn**.  The subversion repositories will be in a folder (**/svn**) inside the container.  The container may be accessed from the docker host at
 
    `http://localhost/svn/reponame`
 
@@ -14,30 +14,30 @@ and at the docker host IP address from external hosts.
 
 ---------------------
 ### Docker Image Versioning
-The (default) version of the alpine-svn docker image is known as **latest**.  It will provide the latest (highest numbered) released image.
+The (default) version of the *alpine-svn* docker image is known as **latest**.  It will provide the latest (highest numbered) released image.
 
-Other (older) versions of the alpine-svn docker image are available under the **Tags** selection at the top of the docker hub page.
+Other (older) versions of the *alpine-svn* docker image are available under the **Tags** selection at the top of the docker hub page.
 
-The development version of the alpine-svn docker image will be tagged **dev**, and should not be trusted.
+The development version of the *alpine-svn* docker image will be tagged **dev**, and should not be trusted.
 
 ---------------------
 ### Access the Subversion Repository
 
-The subversion repository can be accessed using all of the tools provided by the Subversion library.  
+The subversion repository may be accessed using all of the tools provided by the Subversion library.  
 
-Access to the subversion system is provided on port 80 on the IP address of the docker host that the container is running under.  If port 80 is in use, another port can be specified using the -p docker flag.  For example,
+Access to the subversion system is provided on port **80** on the IP address of the docker host that the container is running under.  If port 80 is in use, another port can be specified using the **-p** docker flag.  For example,
 
-   -p 90:80  
+   **-p 90:80**
 
 will remap the external (to the container) port 90 to the container port 80.
 
 #### Web Browser
 
-For example, to access the repository MyRepo on the host hostname.com using a web browser,
+For example, to access the repository **MyRepo** on the host hostname.com using a web browser,
 
 http://hostname.com/svn/MyRepo
 
-will give a listing of the MyRepo root folder.  If the server was started on port 90,
+will produce a *Collection of Repositories* listing of the **MyRepo** root folder.  If the server was started on port 90,
 
 http://hostname.com/svn:90/MyRepo
 
@@ -60,27 +60,27 @@ http://svnbook.red-bean.com/
 All options are CASE sensitive, and, of course, OPTIONAL
 
 There are 3 types of command-line options:
-  - Docker run-time options (or flags)
-  - Mount-point (or Volume) Options
-  - Environment Options
+  - **Docker Run-time Options** (or flags)
+  - **Mount-point (or Volume) Options**
+  - **Environment Options**
 
 ---------------------
 ### Docker Options
 
- #### -e Set Environment Variable
+ **-e Set Environment Variable**
   sets a (container) environment value.
     For example,  -e SVN_USER=jay
 
- #### -p Port map
+ **-p Port map**
  maps an external (docker host) port to an internal (container) port.
     For example,  -p 90:80
 
- #### -v Volume mount-point
+ **-v Volume mount-point**
  mounts an external (docker host) directory to an internal (container) directory.  Any changes to the 
  internal directory are recorded in the external directory.
     For example,  -v /home/my/svn:/svn
 
- #### --name Set container run-time name
+ **--name Set container run-time name**
  Creates a name to reference the container by.
     For example,  --name=apache-svn
 
