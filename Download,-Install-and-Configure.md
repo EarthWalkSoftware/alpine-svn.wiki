@@ -5,7 +5,9 @@
 
     docker run -d -P --name=apache-svn earthwalksoftware/alpine-svn  
 
-This will run *alpine-svn* in a container named **apache-svn**.  The subversion repositories will be in a folder (**/svn**) inside the container.  The container may be accessed from the docker host at
+This will run *alpine-svn* in a container named **apache-svn**.  The subversion repositories will be in a folder (**/svn**) inside the container.  **No repository will be created** by this command (refer to *Manual Configuration*, below). 
+
+The container may be accessed from the docker host at
 
    http://localhost/svn/reponame
 
@@ -28,7 +30,7 @@ Access to the subversion system is provided on port **80** on the IP address of 
 
    **-p 90:80**
 
-will remap the external (to the container) port 90 to the container port 80.
+will remap the external port 90 to the container port 80.
 
 #### Web Browser
 
@@ -152,7 +154,7 @@ You will be prompted to (silently) enter the password. Use the **-c** flag with 
 
 **Add template folders to a newly created repository (Optional)**
 
-The following operation should work either from within the container, from the docker host console
+The following operation should work either from within the container, or from the docker host console
 
     svn import -m "Template import" /svn/Template/ http://localhost/svn/myrepo
 
