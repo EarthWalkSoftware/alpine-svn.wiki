@@ -1,15 +1,8 @@
-## Overview of alpine-svn
-
-This document gives an overview of how to install, configure and run the alpine-svn container. For more in depth details, visit (still under construction)
-
-#### EarthWalkSoftware/alpine-svn on GitHub
-
-#### https://github.com/EarthWalkSoftware/alpine-svn
-
+Install, Configure and Run the *alpine-svn docker* container. 
 ---------------------
 ### Quick Start
 
- Run latest version (user=guest , password=guest)
+ Run latest version (user=*guest* , password=*guest*)
 
       docker run -d -P --name=apache-svn earthwalksoftware/alpine-svn  
 
