@@ -1,5 +1,0 @@
-# EarthWalkSoftware/alpine-svn
-
-`````
-htpasswd
-`````
