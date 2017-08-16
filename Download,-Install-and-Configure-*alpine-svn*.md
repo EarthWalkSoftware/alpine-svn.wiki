@@ -1,4 +1,5 @@
-Install, Configure and Run the *alpine-svn docker* container. 
+
+Download, Install and Configure *alpine-svn*. 
 ---------------------
 ### Quick Start
 
