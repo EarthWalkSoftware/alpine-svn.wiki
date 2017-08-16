@@ -1,7 +1,7 @@
 
-### Quick Start
+## Quick Start
 
- Run latest version (user=*guest* , password=*guest*)
+ Running latest version (user=*guest* , password=*guest*):
 
     docker run -d -P --name=apache-svn earthwalksoftware/alpine-svn  
 
@@ -14,7 +14,7 @@ The container may be accessed from the docker host at
 and at the docker host IP address from external hosts.
 
 ---------------------
-### Docker Image Versioning
+## Docker Image Versioning
 The **default** version of the *alpine-svn* docker image is known as **latest**.  It will provide the latest (highest numbered) released image.
 
 Other (*older*) versions of the *alpine-svn* docker image are available under the **Tags** selection at the top of the docker hub page.
@@ -22,7 +22,7 @@ Other (*older*) versions of the *alpine-svn* docker image are available under th
 The development version of the *alpine-svn* docker image will be tagged **dev**, and should not be trusted.
 
 ---------------------
-### Access the Subversion Repository
+## Accessing the Subversion Repository
 
 The subversion repository may be accessed using all of the tools provided by the *Subversion* library.  
 
@@ -32,29 +32,41 @@ Access to the subversion system is provided on port **80** on the IP address of 
 
 will remap the external port 90 to the container port 80.
 
-#### Web Browser
+### Web Browser
 
-**For example**, to access the repository **MyRepo** on the host hostname.com using a web browser,
+**For example**, the repository **MyRepo** on the host hostname.com may be accessed using a web browser as follows
 
-   http://hostname.com/svn/MyRepo
+    http://hostname.com/svn/MyRepo
 
-will produce a *Collection of Repositories* listing of the **MyRepo** root folder on the host *hostname.com*.
+This will produce a listing of the **MyRepo** root folder on the host *hostname.com*.
+
+To list all of the repositories stored in **/svn**,
+
+    http://hostname.com/svn
+
+This will produce a *Collection of Repositories* listing of the **MyRepo** root folder on the host *hostname.com*.
 
 If the server was started on port **90**,
 
-   http://hostname.com/svn:90/MyRepo
+    http://hostname.com/svn:90/MyRepo
 
 will work.
 
-#### Console Mode
+### Console Mode
+
+ **Connect to the container from the docker host console**:
+
+    docker exec -it apache-svn sh
+
+When the connection has completed, a **\#** will appear, indicating that the console is connected to the container as *root*.
 
 Refer to instructions in the Subversion manual at
 
-https://subversion.apache.org/docs/
+   https://subversion.apache.org/docs/
 
 or, easier (or just more familiar),
 
-http://svnbook.red-bean.com/
+   http://svnbook.red-bean.com/
 
 (Download if from here: http://svnbook.red-bean.com/en/1.7/svn-book.pdf)
 
