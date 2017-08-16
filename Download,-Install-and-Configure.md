@@ -1,6 +1,4 @@
 
-Download, Install and Configure *alpine-svn*. 
----------------------
 ### Quick Start
 
  Run latest version (user=*guest* , password=*guest*)
