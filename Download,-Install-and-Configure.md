@@ -21,11 +21,11 @@ and at the docker host IP address from external hosts.
 
 ---------------------
 ### Docker Image Versioning
-The (default) version of the alpine-svn docker image is known as *latest*.  It will provide the latest (highest numbered) released image.
+The (default) version of the alpine-svn docker image is known as **latest**.  It will provide the latest (highest numbered) released image.
 
-Other (older) versions of the alpine-svn docker are available under the *Tags* selection at the top of the docker hub page.
+Other (older) versions of the alpine-svn docker image are available under the **Tags** selection at the top of the docker hub page.
 
-The development version of the alpine-svn docker will be tagged *dev*, and should not be trusted.
+The development version of the alpine-svn docker image will be tagged **dev**, and should not be trusted.
 
 ---------------------
 ### Access the Subversion Repository
