@@ -14,5 +14,5 @@ _____________________
 
 The following pages are available:
 
-+ [Install, Configure and Run the container](Install, Configure and Run the *alpine-svn docker* container)
++ [Install, Configure and Run the container](https://github.com/EarthWalkSoftware/alpine-svn/wiki/Download,-Install-and-Configure)
 +
