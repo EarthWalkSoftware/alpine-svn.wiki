@@ -14,14 +14,7 @@ The container may be accessed from the docker host at
 and at the docker host IP address from external hosts.
 
 ---------------------
-## Sections
- + [[Docker Image Versioning|docker-image-vers]]
- + Section 2
-    + Section 2.1
- + Section 3
-
----------------------
-## [Docker-Image-Versioning](#docker-image-vers)
+### Docker Image Versioning  
 The **default** version of the *alpine-svn* docker image is known as **latest**.  It will provide the latest (highest numbered) released image.
 
 Other (*older*) versions of the *alpine-svn* docker image are available under the **Tags** selection at the top of the docker hub page.
@@ -47,17 +40,17 @@ will remap the external port 90 to the container port 80.
 
 This will produce a listing of the **MyRepo** root folder on the host *hostname.com*.
 
-To list all of the repositories stored in **/svn**,
-
-    http://hostname.com/svn
-
-This will produce a *Collection of Repositories* listing of the **MyRepo** root folder on the host *hostname.com*.
-
 If the server was started on port **90**,
 
     http://hostname.com/svn:90/MyRepo
 
 will work.
+
+To list all of the repositories stored in **/svn**,
+
+    http://hostname.com/svn
+
+This will produce a *Collection of Repositories* listing of the **MyRepo** root folder on the host *hostname.com*.
 
 ### Console Mode
 
