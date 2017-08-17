@@ -8,9 +8,9 @@ In addition to the core applications loaded with the Alpine Linux base image, th
 
     + [apache2-webdav](http://www.webdav.org/) - "Web-based Distributed Authoring and Versioning".
 
-    + [mod_dav_svn](http://www.webdav.org/mod_dav/) - Provides an Apache interface, via apache2-webdav, to the subversion version control system.
-
 + [subversion](https://subversion.apache.org/) - an open source version control system. 
+
+    + [mod_dav_svn](http://www.webdav.org/mod_dav/) - Provides an Apache interface, via apache2-webdav, to the subversion version control system.
 
 ### Data Initalization Files
 
@@ -20,7 +20,7 @@ The following data files are copied to the container folder **/etc/apche2/conf.d
 
     Contains a single user: username=*guest*, password=*guest*
 
-+ [vh-davsvn.conf]() - **webdav** configuration file.
++ [vh-davsvn.conf](https://github.com/EarthWalkSoftware/alpine-svn/wiki/davsvn.conf) - **webdav** configuration file.
 
 ### Scripts
 
