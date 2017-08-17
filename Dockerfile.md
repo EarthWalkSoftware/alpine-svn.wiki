@@ -1,4 +1,4 @@
-The **Dockerfile** contains instructions used by the *docker build* command to create the **alpine-svn** image file, which is then used to create a run-time container from the imbedded instructions. 
+The **Dockerfile** contains instructions used by the *docker build* command to create the **alpine-svn** image file, which is then used to construct a run-time container from the imbedded instructions. 
 
 The following steps are performed in the file:
 
@@ -6,8 +6,8 @@ The following steps are performed in the file:
 
 2. The **VOLUME** instruction is used to set-up the creation of the **/svn** mount-point;
 
-3. The **ENV** instruction is used to set-up the creation of the **SVN_ROOT** environment variable and set the value to the **/svn** mount-point.  
-Note: that if no **/svn** mount-point is declared when the container is created, **SVN_ROOT** will be set to the image's **/svn** folder.
+3. The **ENV** instruction is used to set-up the creation of the **SVN_ROOT** environment variable and set the value to the **/svn** mount-point.
+**Note**: if no **/svn** mount-point is declared when the container is created, **SVN_ROOT** will be set to the image's **/svn** folder.
 
 4. The **RUN** instruction is used to set-up the 
    + addition of packages from the **Alpine Linux** repository to the image file. Refer to [What the Container Contains](https://github.com/EarthWalkSoftware/alpine-svn/wiki/What-the-Container-Contains) for details;
@@ -22,5 +22,5 @@ Note: that if no **/svn** mount-point is declared when the container is created,
 
 7. The **EXPOSE** instruction is set-up to allow port 80 to be used for network connection;
 
-8. The **CMD** instruction is set-up to start the **run.sh** script.
+8. The **CMD** instruction is set-up to run the **run.sh** script after constructing the container.
  
