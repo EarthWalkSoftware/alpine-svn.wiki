@@ -156,7 +156,7 @@ Basically, the following will work to create a *new* repository named **myrepo**
 
 Refer to the instructions on the **Apache htpasswd** web page at
 
-    https://httpd.apache.org/docs/current/programs/htpasswd.html
+   https://httpd.apache.org/docs/current/programs/htpasswd.html
 
 The following command will add a new, or modify a current, user in the current *davsvn.htpasswd* file located in */etc/apache2/conf.d*
 
