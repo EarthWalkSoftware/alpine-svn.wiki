@@ -1,24 +1,26 @@
-The **Dockerfile** contains instructions used by the *docker build* command to create the **alpine-svn** image file. The following steps are performed:
+The **Dockerfile** contains instructions used by the *docker build* command to create the **alpine-svn** image file, which is then used to create a run-time container from the imbedded instructions. 
 
-1. The **FROM** instruction is executed with the **alpine** argument to initialize a new image build using the latest alpine base image;
+The following steps are performed in the file:
 
-2. Declares the **/svn** mount-point with the **VOLUME** instruction;
+1. The **FROM** instruction with the **alpine** argument is used to initialize a new image build using the latest **Alpine Linux** base image;
 
-3. Declares the **SVN_ROOT** environment variable with the **ENV** instruction and sets it to the **/svn** mount-point.  
-Note: that if no **/svn** mount-point is declared at run time, **SVN_ROOT** will be set to **/svn**.
+2. The **VOLUME** instruction is used to set-up the creation of the **/svn** mount-point;
 
-4. Sets-up and processes 2 **RUN** instructions to:  
-   + install packages from the alpine repository. Refer to [What the Container Contains](https://github.com/EarthWalkSoftware/alpine-svn/wiki/What-the-Container-Contains) for details;
-   + create a */run/apache* folder;
+3. The **ENV** instruction is used to set-up the creation of the **SVN_ROOT** environment variable and set the value to the **/svn** mount-point.  
+Note: that if no **/svn** mount-point is declared when the container is created, **SVN_ROOT** will be set to the image's **/svn** folder.
 
-5. Sets-up and processes 3 **COPY** instructions to:
-   + Copy the vh-davsvn.conf file to the container's /etc/apache/conf.d folder;
-   + copy the davsvn-htpasswd file to the container's /etc/apache/conf.d folder;
-   + copy the **run.sh** script to the container's root folder (**/**);
+4. The **RUN** instruction is used to set-up the 
+   + addition of packages from the **Alpine Linux** repository to the image file. Refer to [What the Container Contains](https://github.com/EarthWalkSoftware/alpine-svn/wiki/What-the-Container-Contains) for details;
+   + creation of a */run/apache2* folder on the container;
 
-6. Sets-up and processes a **RUN** instruction to modify the permissions on the **run.sh** file;
+5. The **COPY** instruction is used to set-up a copy of the
+   + **vh-davsvn.conf** file to the container's **/etc/apache/conf.d** folder;
+   + **davsvn-htpasswd** file to the container's **/etc/apache/conf.d** folder;
+   + **run.sh** script to the container's root folder (**/**);
 
-7. Exposes the Linux port 80 using the EXPOSE instruction to allow port 80 to be used for network connection;
+6. The **RUN** instruction is set-up to modify the permissions on the **run.sh** file;
 
-8. Starts the **run.sh** script using the CMD instruction before exiting.
+7. The **EXPOSE** instruction is set-up to allow port 80 to be used for network connection;
+
+8. The **CMD** instruction is set-up to start the **run.sh** script.
  
