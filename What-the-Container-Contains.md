@@ -16,7 +16,7 @@ In addition to the core applications loaded with the Alpine Linux base image, th
 
 The following data files are copied to the container folder **/etc/apche2/conf.d**:
 
-+ [davsvn.htpasswd]() - user authorization file.
++ [davsvn.htpasswd](https://github.com/EarthWalkSoftware/alpine-svn/wiki/davsvn.htpasswd) - user authorization file.
 
     Contains a single user: username=*guest*, password=*guest*
 
