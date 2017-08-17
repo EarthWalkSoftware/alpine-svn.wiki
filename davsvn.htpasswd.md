@@ -3,7 +3,7 @@ Refer to the [htpasswd](https://httpd.apache.org/docs/current/programs/htpasswd.
 
 **Adding / Modifying a User Entry**
 
-The following command will add a new, or modify a current, user in the current *davsvn.htpasswd* file located in */etc/apache2/conf.d*
+The following command will add a new, or modify a current, user in the *davsvn.htpasswd* file located in */etc/apache2/conf.d*
 
     htpasswd /etc/apache2/conf.d/davsvn.htpasswd username  
 
