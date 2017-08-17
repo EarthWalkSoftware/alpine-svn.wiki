@@ -1,7 +1,7 @@
 The **run.sh** ash shell script performs the following steps:
 
 1. creates a *new* repository if the **SVN_REPO** environment variable is set;
-2. tests for a *template* folder in the current **/SVN** path and, if not found, creates one with the following folders
+2. tests for a *template* folder in the current **/svn** path and, if not found, creates one with the following folders
     + **tags**
     + **branches**
     + **trunk**
