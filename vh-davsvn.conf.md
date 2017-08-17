@@ -1,4 +1,4 @@
-The davsvn.conf file is used to set-up the apache 2 server to work properly with the subversion versioning system through WebDav and mod_dav_svn.
+The **davsvn.conf** file is used to set-up the *apache 2* server to work properly with the subversion versioning system through *WebDav* and *mod_dav_svn*.
 
 The contents of the file, and what the implications of a given setting value, are explained very well, if not verbosely, in the document at 
 [SVN Server Configuration](http://svnbook.red-bean.com/en/1.7/svn.serverconfig.httpd.html), 
