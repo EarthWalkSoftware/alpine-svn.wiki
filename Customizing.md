@@ -8,7 +8,7 @@ This section is about *customizing* **alpine-svn** only.
 
 ***
 
-In the following discussion, /dev is the folder on your development which will hold the folder containing the alpine-svn source.
+In the following discussion, **/dev** is the folder on your development which will hold the folder containing the **alpine-svn** source.
 
 #### Get A Copy Of alpine-svn
 
@@ -26,4 +26,4 @@ The first step is to get a copy of the source of [alpine-svn](https://github.com
 
     cd alpine-svn
 
-4. 
+***
