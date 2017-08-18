@@ -18,8 +18,12 @@ The first step is to get a copy of the source of [alpine-svn](https://github.com
 
     cd /dev  
 
-2. Clone the alpin-svn.git file into the /dev folder  
+2. Clone the *alpine-svn.git* file into the **/dev** folder  
 
     git clone https://github.com/EarthWalkSoftware/alpine-svn.git  
 
-3. 
+3. A new folder has been created named alpine-svn containing all of the files needed to create a new version of the project.
+
+    cd alpine-svn
+
+4. 
