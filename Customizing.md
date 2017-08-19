@@ -6,11 +6,11 @@
 
 This section is about *customizing* **alpine-svn** only.
 
-***
-
 In the following discussion, **/dev** is the folder on your development which will hold the folder containing the **alpine-svn** source.
 
-#### Get A Copy Of alpine-svn
+***
+
+#### Get a copy of alpine-svn
 
 The first step is to get a copy of the source of [alpine-svn](https://github.com/EarthWalkSoftware/alpine-svn/tree/master) from the [GitHub](https://github.com) repository.
 
