@@ -31,3 +31,5 @@ The following pages are available:
 
     + [run.sh](https://github.com/EarthWalkSoftware/alpine-svn/wiki/run.sh)
       Sets up the run-time environment, copies data files, and starts the apache2 web server
+
++ [License](https://github.com/EarthWalkSoftware/alpine-svn/wiki/License)
